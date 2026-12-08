@@ -85,3 +85,6 @@ Runtime prerequisites:
 - `README.md` - feature overview and architecture table.
 - `CONTRIBUTING.md` - setup, conventions, PR checklist.
 - `ROADMAP.md` - planned phases and scoped work.
+- `docs/wasm/README.md` - WebAssembly port plan, task checklist, ADRs and handoff protocol.
+  Before working on the wasm port, read that file and the latest handoff in
+  `docs/wasm/handoffs/`.
